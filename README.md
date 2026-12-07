@@ -27,3 +27,4 @@ Full-stack application enforcing strict, database-backed rule evaluation for dis
 ## Live Deployment Links
 - Frontend: `<ADD_LIVE_FRONTEND_URL>`
 - Backend: `<ADD_LIVE_BACKEND_URL>`
+# Rule-Based-Discount-Eligibility-Management-System
